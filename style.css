@@ -1,0 +1,177 @@
+body { 
+    background-color: lightblue;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+header {
+    background-color: #00334b;
+    padding: 20px;
+}
+div {
+    display: flex;
+    align-items: center;
+}
+/*essa é a foto do perfil do topo*/
+ .perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;
+    margin: 0% 15px;
+    }
+    /* usei -margin- para o nome do lado do meu perfil ter um pouco de espaço porque as maneiras que eu tentei deu bug ai preferi deixar assim*/
+ header ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ header li {
+   margin: 0 15px
+ }
+ nav {
+   margin: 0 auto;
+ }
+header a {
+text-decoration: none;
+color: rgb(235, 231, 231);
+}
+ header a:hover { 
+    color: #7f98a3;
+ }
+/* esse h1 nao vai precisar mudar*/
+ h1{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ .foto-grande {
+    width: 420px;
+    height: 420px;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin-right: 20px;
+    margin-top: 60px
+ }
+ /* aqui eu terminei a parte introdutória da primeira pagina*/
+ p{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+ }
+ /* aqui começa outra pagina <sobre mim>*/
+ .favorito { 
+width: 270px;
+height: 270px;
+border: 3px solid black;
+border-radius: 10px;
+margin-right: 20px;
+margin-top: 40px;
+}
+.bonito {
+   width: 270px;
+   height: 270px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px;
+} 
+.parceiros {
+   width: 300px;
+   height: 300px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px;
+}
+.escola {
+   width: 270px;
+   height: 270px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px; 
+}
+.projeto {
+   width: 260px;
+   height: 260px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px;
+}
+.contato {
+   display: flex;
+   justify-content: center;
+   margin-top: 40px;
+}
+form {
+   background-color: #f5f5f5;
+   padding: 25px;
+   border-radius: 10px;
+   width: 320px;
+   display: flex;
+   flex-direction: column;
+}
+form label{
+   margin-top: 10px;
+   font-weight: bold;
+}
+form input,
+form textarea {
+   margin-top: 5px;
+   padding: 10px;
+   border-radius: 6px;
+   border: 1px solid #ccc;
+}
+form input:focus
+form textarea:focus {
+   outline: none;
+   border: 1px solid teal;
+}
+form button {
+   margin-top: 15px;
+   padding: 10px;
+   border: none;
+   border-radius: 6px;
+   background-color: teal;
+   color: white;
+   cursor: pointer;
+}
+form button:hover {
+   background-color:  darkcyan;
+}
+.instagram {
+   text-align: center;
+   margin-top: 20px;
+}
+.instagram a {
+   color: teal;
+   text-decoration: none;
+   font-weight: bold;
+}
+.instagram a:hover {
+   text-decoration: underline;
+}
+.treino {
+   width: 270px;
+   height: 270px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px; 
+}
+.bom {
+   width: 270px;
+   height: 270px;
+   border: 3px solid black;
+   border-radius: 10px;
+   margin-right: 20px;
+   margin-top: 40px; 
+}
+
